@@ -2,7 +2,7 @@
 
 ## 1. react öncelikle gönderdiğim sayfa react.dev oku
 **Notlar / Cevaplar:**
-<!-- Buraya notlarını alabilirsin -->
+okudum dayı notlar spesifik başlıklarda
 <br>
 <br>
 
@@ -18,7 +18,7 @@
 
 ## 3. props, component nedir öğren
 **Notlar / Cevaplar:**
-<!-- Buraya notlarını alabilirsin -->
+component ve element aynı şey değil, componentlar elementlerden oluşuyor
 <br>
 <br>
 
@@ -26,7 +26,31 @@
 
 ## 4. jsx nedir öğrenilecek
 **Notlar / Cevaplar:**
-<!-- Buraya notlarını alabilirsin -->
+1)  JSX şu -> const element = <h1>Hello, world!</h1>;
+    reactta jsx zorunlu olmasa da best practice olarak kullanılıyor
+
+    normal js variableları jsx içinde böyle {} içinde kullanılıyor:
+    const name = 'Josh Perez';
+    const element = <h1>Hello, {name}</h1>;
+
+    böyle parantezli daha okay
+    const element = (
+        <h1>
+            Hello, {formatName(user)}!
+        </h1>
+    );
+
+    Since JSX is closer to JavaScript than to HTML, React DOM uses camelCase property naming convention instead of HTML attribute names.
+    For example, class becomes className in JSX, and tabindex becomes tabIndex.
+<br>
+2)  Rendering diye bir olay var:
+    const root = ReactDOM.createRoot(
+        document.getElementById('root')
+    );
+    const element = <h1>Hello, world</h1>;
+    root.render(element);
+    elementler jsxle yazıldıktan sonra böyle renderlanıyor ama bir kere render yapılıyor genelde -> In practice, most React apps only call root.render() once. In the next sections we will learn how such code gets encapsulated into stateful components.
+    bu render olayı tekrar yapıldı diyelim, sadece değişen yerler güncelleniyor sayfada o yüzden efficient
 <br>
 <br>
 
